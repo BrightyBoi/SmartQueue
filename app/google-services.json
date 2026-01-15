@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996316194892",
+    "project_id": "smartqueue-36ca5",
+    "storage_bucket": "smartqueue-36ca5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996316194892:android:e8e193b98b6598c6b4ace9",
+        "android_client_info": {
+          "package_name": "com.example.smartqueue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3HRw7qGNIwkEiZSuu-Pm5PiW9g8MmxMI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
